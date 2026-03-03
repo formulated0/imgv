@@ -1,0 +1,13 @@
+[package]
+name = "imgv"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "imgv"
+path = "src/main.rs"
+
+[dependencies]
+winit = "0.29.15"
+pixels = "0.15.0"
+image = "0.25"
